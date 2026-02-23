@@ -69,7 +69,11 @@ http://localhost:3000
 ```
 
 ---
+Add .env file with:
+   MONGO_URL=
+   JWT_SECRET=
 
+---
 ## Authentication Flow
 
 - User registers or logs in
@@ -87,3 +91,10 @@ scalable-web-app/
    client/
    server/
 ```
+## Scalability Plan
+- Separate frontend & backend deployment
+- Use environment variables for config
+- Use centralized error handling
+- Implement refresh tokens
+- Use cloud services like AWS/Vercel
+  
